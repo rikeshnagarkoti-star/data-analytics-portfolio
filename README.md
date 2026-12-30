@@ -59,9 +59,9 @@ A group project examining investment uncertainty through a simulated portfolio c
 
 A group project modelling patient arrivals, length of stay and hospital occupancy. Used simulation to estimate patient diversion and determine the bed capacity required to meet an occupancy target.
 
-8. Data-Driven Leadership – Weekly Assignments (Weeks 1–6)
+### 8. Data-Driven Leadership – Weekly Assignments (Weeks 1–6)
 
-Tools: R, Python, Statistical Analysis, Simulation, Financial Analysis, Data Visualisation
+**Tools:** R, Python, Statistical Analysis, Simulation, Financial Analysis, Data Visualisation
 
 A collection of six weekly assignments completed as part of the Data-Driven Leadership course at Dalarna University. Topics include Net Present Value, the Secretary Problem, Risk Premium, Data Privacy and Surveillance, Neuroevolution, and Emotional Intelligence. The assignments explore how data, statistical methods and critical thinking can support decision-making and leadership.
 
