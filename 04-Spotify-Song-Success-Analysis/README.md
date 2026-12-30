@@ -46,4 +46,7 @@ Contributed to the research and analytical workflow, including data preprocessin
 
 ## Project Materials
 
-The final research report, Jupyter Notebook and presentation are included in this repository.
+- `Spotify_Song_Success_Analysis.pdf` – Final research report
+- `Spotify-Song-Success-Machine-Learning.ipynb` – Jupyter Notebook containing data analysis and machine learning workflows
+- `Spotify-Song-Success-Analysis-Presentation.pptx` – Presentation slides
+- `Spotify-Song-Success-Analysis-Presentation.pdf` – PDF version of the presentation
