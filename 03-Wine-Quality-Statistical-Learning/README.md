@@ -50,4 +50,12 @@ The project applied regression, classification and unsupervised learning methods
 
 ## Project Materials
 
-Final reports, supporting visualisations and relevant project materials will be added here.
+### Part 1 – Regression and Classification
+
+- `01-Wine-Quality-Regression-and-Classification.pdf` – Final assignment report
+- `01-Wine-Quality-Regression-and-Classification.py` – Python analysis script
+
+### Part 2 – Advanced Statistical Learning
+
+- `02-Wine-Quality-Advanced-Statistical-Learning.pdf` – Final assignment report
+- `02-Wine-Quality-Advanced-Statistical-Learning.py` – Python analysis script
