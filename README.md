@@ -22,37 +22,43 @@ An interactive dashboard exploring sales, profit and product performance through
 
 A group project analysing revenue, marketing expenditure and return on marketing investment (ROMI) across US locations. The dashboard compares regional performance and explores potential expansion opportunities.
 
-### 3. Wine Quality Prediction – Home Assignment 1
-**Tools:** Statistical Learning, Regression, Classification
+### 3. Wine Quality Prediction and Exploration
 
-Analysed red and white wine datasets to investigate factors associated with wine quality. Applied linear regression, non-linear modelling, logistic regression and classification methods, with model evaluation using cross-validation.
+A two-part statistical learning assignment analysing red and white wine datasets to investigate factors associated with wine quality.
 
-### 4. Wine Quality Prediction and Exploration – Home Assignment 2
-**Tools:** Statistical Learning, Decision Trees, Random Forest, SVM, PCA, Clustering
+**Part 1 – Regression and Classification**
 
-Explored flexible supervised and unsupervised learning methods using wine quality data. Applied decision trees, random forests, support vector machines, principal component analysis and clustering techniques.
+**Tools:** Linear Regression, Polynomial Regression, Logistic Regression, K-Nearest Neighbours (KNN)
 
-### 5. Spotify Song Success Prediction
+Applied regression and classification methods to explore relationships between wine characteristics and quality. Evaluated model performance using cross-validation.
+
+**Part 2 – Advanced Supervised and Unsupervised Learning**
+
+**Tools:** Decision Trees, Random Forest, Support Vector Machines (SVM), PCA, Clustering
+
+Applied decision trees, random forests and support vector machines for classification, alongside principal component analysis and clustering techniques to explore patterns in the wine data.
+
+### 4. Spotify Song Success Prediction
 **Tools:** Python, Statistical Analysis, Machine Learning
 
 A group project analysing 87,327 tracks. The project involved data preparation, feature engineering and comparing Logistic Regression, Decision Tree, Random Forest and XGBoost models using F1-score and ROC-AUC.
 
-### 6. CSR Report Cover Image Analysis
+### 5. CSR Report Cover Image Analysis
 **Tools:** Image Analysis, Clustering, Data Visualisation
 
 A research project analysing 597 CSR report covers from 317 financial organisations across 66 countries. The study explored visual patterns and identified three design archetypes.
 
-### 7. Investment Portfolio Risk Analysis
+### 6. Investment Portfolio Risk Analysis
 **Tools:** R, Monte Carlo Simulation, Financial Analysis
 
 A group project examining investment uncertainty through a simulated portfolio containing Intel and SSAB shares. Used historical returns and 10,000 Monte Carlo simulation paths to explore possible investment outcomes.
 
-### 8. Hospital Bed Capacity Simulation
+### 7. Hospital Bed Capacity Simulation
 **Tools:** R, Monte Carlo Simulation, Statistical Modelling
 
 A group project modelling patient arrivals, length of stay and hospital occupancy. Used simulation to estimate patient diversion and determine the bed capacity required to meet an occupancy target.
 
-### 9. Leadership and AI Use in Student Teams
+### 8. Leadership and AI Use in Student Teams
 **Tools:** Research Design, Survey Development, Data Analysis
 
 Master's thesis research investigating leadership and AI use in student teams. The project involves research design, survey development, data collection and analysis.
