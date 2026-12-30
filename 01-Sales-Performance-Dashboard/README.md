@@ -1,36 +1,37 @@
-# Sales and Marketing Performance Analysis
+# Sales Performance Dashboard
 
 **Tool:** Microsoft Power BI  
-**Project type:** Group academic project  
-**Team:** Group 16
+**Project type:** Academic project
 
 ## Overview
 
-Developed an interactive business intelligence dashboard to evaluate sales and marketing performance across different US locations. The project examined revenue, marketing expenditure and Return on Marketing Investment (ROMI) to identify high-performing regions and potential locations for business expansion.
+Developed an interactive sales performance dashboard to analyse business performance across product categories, subcategories and geographical locations. The dashboard provides an overview of sales, profit and quantity, helping users explore performance and identify areas requiring attention.
 
 ## My Contribution
 
-Contributed across the project, including data preparation, data modelling, DAX calculations, dashboard development, visualisation, performance analysis and business recommendations.
+Worked across the project, including data preparation, data modelling, DAX calculations, dashboard development, data visualisation and analysis.
 
-## Key Analysis
+## Key Features
 
-- Compared revenue, marketing expenditure and ROMI across sales regions and states.
-- Identified and evaluated 10 potential expansion cities.
-- Analysed city-level revenue, marketing spend, population estimates and ROMI.
-- Developed interactive dashboard pages with filters, KPIs, maps, charts and tables.
-- Prepared business strategy recommendations based on the analysis.
+- KPI cards displaying total sales, total profit and total quantity.
+- Sales and profit analysis across product categories and subcategories.
+- Geographical analysis of sales across different locations.
+- Interactive filters and slicers for exploring business performance.
+- Dynamic discount-change parameter and predicted-profit calculation.
+- Charts, tables and maps to communicate key business metrics.
 
-## Key Findings
+## Key Insights
 
-- Region 1 demonstrated stronger overall marketing efficiency, with a higher ROMI and lower average marketing expenditure.
-- Glendale showed particularly strong expansion potential, combining high ROMI with a large estimated population.
-- The analysis highlighted opportunities to prioritise smaller and mid-sized cities with promising marketing returns.
+- Compared sales and profit performance across different product categories.
+- Identified differences in profitability between product subcategories.
+- Explored geographical sales distribution.
+- Used a discount parameter to examine potential changes in predicted profit.
 
 ## Skills Demonstrated
 
 - Power BI dashboard development
-- Data modelling and DAX
+- Data preparation and modelling
+- DAX calculations
+- KPI development and reporting
 - Data visualisation
-- Marketing performance analysis
-- ROMI and KPI analysis
-- Business strategy and decision support
+- Sales and profitability analysis
