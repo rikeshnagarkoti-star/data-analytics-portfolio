@@ -37,3 +37,12 @@ Contributed across the project, including data preparation, data modelling, DAX 
 - ROMI and KPI analysis
 - Business strategy and decision support
 
+## Project Materials
+
+- `Sales-and-Marketing-Performance-Analysis.pbix` – Power BI dashboard file
+- `01-Sales-Marketing-Task-1.png` – Dashboard screenshot for Task 1
+- `02-Sales-Marketing-Task-2.png` – Dashboard screenshot for Task 2
+- `03-Sales-Marketing-Task-3.png` – Dashboard screenshot for Task 3
+- `04-Sales-Marketing-Business-Strategy.png` – Business strategy analysis
+- `05-Sales-Marketing-AI-Reflection.png` – AI reflection
+
