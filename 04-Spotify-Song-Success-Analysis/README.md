@@ -27,10 +27,10 @@ Contributed to the research and analytical workflow, including data preprocessin
 
 ## Key Findings
 
-- Soundtrack and non-soundtrack songs showed statistically significant differences across several audio features.
-- Acousticness, instrumentalness, energy and loudness were among the most influential predictors.
+- Soundtrack and non-soundtrack songs showed statistically significant differences across several audio features, although the effect sizes were generally small.
+- Acousticness, instrumentalness, energy and loudness were among the influential features in the analysis.
 - Logistic Regression achieved a baseline ROC-AUC of 0.7928.
-- Hyperparameter-tuned XGBoost achieved an improved ROC-AUC of 0.8232.
+- Hyperparameter-tuned XGBoost achieved a ROC-AUC of 0.8232.
 - Threshold optimisation improved the Logistic Regression F1-score from 0.1717 to 0.2885.
 
 ## Skills Demonstrated
@@ -46,4 +46,4 @@ Contributed to the research and analytical workflow, including data preprocessin
 
 ## Project Materials
 
-The final research report, supporting analysis and relevant project materials will be added here.
+The final research report, Jupyter Notebook and presentation are included in this repository.
