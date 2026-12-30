@@ -50,4 +50,12 @@ The study analysed 597 CSR report covers from 317 organisations across 66 countr
 
 ## Project Materials
 
-The final research report, Python scripts, presentation and supporting visualisations are included in this repository.
+- `CSR-Report-Cover-Image-Analysis.pdf` – Final research report
+- `CSR-Report-Cover-Image-Analysis-Presentation.pptx` – Presentation slides
+- `CSR-Report-Cover-Image-Analysis-Presentation.pdf` – PDF version of the presentation
+- `01-Extract-Financial-Services-Data.py` – Extract and filter financial services data
+- `02-Copy-Financial-Services-PDFs.py` – Collect relevant CSR report PDFs
+- `03-Extract-CSR-Cover-Images.py` – Extract cover images from PDF reports
+- `04-Create-CSR-Image-Dataset.py` – Prepare the image dataset
+- `05-Rename-CSR-Cover-Images.py` – Organise image filenames for validation
+- `06-CSR-Image-Analysis-and-Clustering.py` – Extract visual features and perform clustering
