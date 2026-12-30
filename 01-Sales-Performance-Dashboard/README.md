@@ -1,11 +1,13 @@
+
+
 # Sales Performance Dashboard
 
-**Tool:** Microsoft Power BI  
+**Tools:** Microsoft Power BI, DAX  
 **Project type:** Academic project
 
 ## Overview
 
-Developed an interactive sales performance dashboard to analyse business performance across product categories, subcategories and geographical locations. The dashboard provides an overview of sales, profit and quantity, helping users explore performance and identify areas requiring attention.
+Developed a single-page interactive sales performance dashboard to analyse business performance across product categories, subcategories and geographical locations. The dashboard provides an overview of sales, profit and quantity, helping users explore performance and identify areas requiring attention.
 
 ## My Contribution
 
@@ -23,9 +25,9 @@ Worked across the project, including data preparation, data modelling, DAX calcu
 ## Key Insights
 
 - Compared sales and profit performance across different product categories.
-- Identified differences in profitability between product subcategories.
-- Explored geographical sales distribution.
-- Used a discount parameter to examine potential changes in predicted profit.
+- Explored profitability differences between product subcategories.
+- Examined geographical sales distribution across locations.
+- Used a discount-change parameter to explore potential changes in predicted profit.
 
 ## Skills Demonstrated
 
@@ -35,3 +37,4 @@ Worked across the project, including data preparation, data modelling, DAX calcu
 - KPI development and reporting
 - Data visualisation
 - Sales and profitability analysis
+
