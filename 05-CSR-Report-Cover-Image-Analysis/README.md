@@ -18,7 +18,7 @@ The study analysed 597 CSR report covers from 317 organisations across 66 countr
 - Matched report records with available images and prepared a master dataset.
 - Organised and renamed image files to support manual validation.
 - Used Python-based image analysis to extract visual features, including dominant colours, text density, whitespace, visual complexity and colourfulness.
-- Experimented with automated image classification using CLIP and applied manual classification for the final visual-element analysis.
+- Experimented with automated image classification using CLIP. Manual classification was used for the final visual-element analysis.
 - Applied feature scaling and K-Means clustering to identify three distinct cover design strategies.
 - Compared visual patterns across publication years, report languages and geographical regions.
 
@@ -31,8 +31,8 @@ The study analysed 597 CSR report covers from 317 organisations across 66 countr
   - Minimalist Corporate Covers (41.4%)
   - Nature Image Covers (31.0%)
   - Complex Graphic Covers (27.6%)
-- Nature imagery increased from 33.1% in 2008–2012 to 39.9% in 2015–2017.
-- English-language reports showed higher text density and visual complexity, while non-English reports generally used more whitespace.
+- Nature imagery increased from 33.1% to 39.9% over the study period.
+- English-language reports showed higher text density, while non-English reports generally used more whitespace.
 - Visual strategies also differed across geographical regions.
 
 ## Skills Demonstrated
@@ -50,4 +50,4 @@ The study analysed 597 CSR report covers from 317 organisations across 66 countr
 
 ## Project Materials
 
-The final research report, Python scripts and supporting visualisations will be added here.
+The final research report, Python scripts, presentation and supporting visualisations are included in this repository.
