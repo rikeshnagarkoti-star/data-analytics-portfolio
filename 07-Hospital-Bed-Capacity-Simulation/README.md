@@ -46,4 +46,7 @@ Contributed to the simulation, statistical analysis, interpretation of results a
 
 ## Project Materials
 
-Final research report, R simulation script and supporting visualisations are included in this repository.
+- `Hospital-Bed-Capacity-Simulation.pdf` – Final research report
+- `Hospital-Bed-Capacity-Simulation.R` – R simulation and analysis script
+- `Hospital-Bed-Capacity-Simulation-Presentation.pptx` – PowerPoint presentation
+- `Hospital-Bed-Capacity-Simulation-Presentation.pdf` – PDF version of the presentation
