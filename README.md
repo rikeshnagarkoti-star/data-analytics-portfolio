@@ -44,9 +44,10 @@ Applied decision trees, random forests and support vector machines for classific
 A group project analysing 87,327 tracks. The project involved data preparation, feature engineering and comparing Logistic Regression, Decision Tree, Random Forest and XGBoost models using F1-score and ROC-AUC.
 
 ### 5. CSR Report Cover Image Analysis
-**Tools:** Image Analysis, Clustering, Data Visualisation
 
-A research project analysing 597 CSR report covers from 317 financial organisations across 66 countries. The study explored visual patterns and identified three design archetypes.
+**Tools:** Python, Image Analysis, K-Means Clustering, Data Visualisation
+
+A group research project analysing 597 CSR report covers from 317 financial services organisations across 66 countries. Used Python-based image analysis and clustering to examine visual patterns and identify three distinct CSR cover design archetypes.
 
 ### 6. Investment Portfolio Risk Analysis
 **Tools:** R, Monte Carlo Simulation, Financial Analysis
