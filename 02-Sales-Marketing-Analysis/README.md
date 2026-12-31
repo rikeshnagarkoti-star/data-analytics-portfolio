@@ -10,6 +10,20 @@
 
 Developed a five-page interactive business intelligence dashboard to evaluate sales and marketing performance across different US locations. The project examined revenue, marketing expenditure and Return on Marketing Investment (ROMI) to identify high-performing regions and potential locations for business expansion.
 
+## Dashboard Preview
+
+**Task 1: Revenue and marketing spend by sales region**
+
+![Task 1 - Revenue and marketing spend by region](01-Sales-Marketing-Task-1.png)
+
+**Task 2: Ten potential expansion cities**
+
+![Task 2 - Ten potential expansion cities](02-Sales-Marketing-Task-2.png)
+
+**Task 3: Interactive dashboard**
+
+![Task 3 - Interactive dashboard](03-Sales-Marketing-Task-3.png)
+
 ## My Contribution
 
 Contributed across the project, including data preparation, data modelling, DAX calculations, dashboard development, visualisation, performance analysis and business recommendations.
