@@ -36,6 +36,15 @@ The project applied regression, classification and unsupervised learning methods
 - The first two principal components explained approximately 49.7% of the total variance.
 - Clustering revealed differences in wine characteristics, although the groups showed only moderate separation.
 
+## Data
+
+The project uses the red and white wine quality datasets provided by the university course. Both files are included in this folder:
+
+- `winequality-red.csv`: 1,599 red wines
+- `winequality-white.csv`: 4,898 white wines
+
+Each wine has 11 physicochemical measurements and a quality score. The files are semicolon-separated.
+
 ## Skills Demonstrated
 
 - Python and data analysis
@@ -59,3 +68,8 @@ The project applied regression, classification and unsupervised learning methods
 
 - `02-Wine-Quality-Advanced-Statistical-Learning.pdf` – Final assignment report
 - `02-Wine-Quality-Advanced-Statistical-Learning.py` – Python analysis script
+
+### Data
+
+- `winequality-red.csv` – Red wine dataset
+- `winequality-white.csv` – White wine dataset
