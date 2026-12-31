@@ -1,5 +1,3 @@
-
-
 # Sales Performance Dashboard
 
 **Tools:** Microsoft Power BI, DAX  
@@ -33,6 +31,10 @@ Worked across the project, including data preparation, data modelling, DAX calcu
 - Examined geographical sales distribution across locations.
 - Used a discount-change parameter to explore potential changes in predicted profit.
 
+## Data
+
+The dashboard uses the Superstore sales dataset (`Superstore.csv`, 9,994 orders), provided by the university course. The file is included in this folder.
+
 ## Skills Demonstrated
 
 - Power BI dashboard development
@@ -41,4 +43,3 @@ Worked across the project, including data preparation, data modelling, DAX calcu
 - KPI development and reporting
 - Data visualisation
 - Sales and profitability analysis
-
