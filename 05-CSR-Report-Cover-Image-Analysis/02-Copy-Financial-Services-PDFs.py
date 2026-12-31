@@ -2,7 +2,8 @@ import pandas as pd
 import os
 import shutil
 
-onedrive_folder = r"C:\Users\USERf\OneDrive\AssignmentData\Data\pdf_converted"
+# Folder that contains the downloaded CSR report PDFs (change to your own path)
+onedrive_folder = r"path\to\pdf_converted"
 csv_file = r"D:\CSR_Coverpages_Extracted\Financial services.csv"
 destination_folder = r"D:\CSR_Coverpages_Extracted\Financial Data"
 
