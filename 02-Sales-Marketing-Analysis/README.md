@@ -1,5 +1,3 @@
-
-
 # Sales and Marketing Performance Analysis
 
 **Tools:** Microsoft Power BI, DAX  
@@ -42,6 +40,13 @@ Contributed across the project, including data preparation, data modelling, DAX 
 - Glendale showed particularly strong expansion potential, combining high ROMI with a large estimated population.
 - The analysis highlighted opportunities to prioritise smaller and mid-sized cities with promising marketing returns.
 
+## Data
+
+The project uses two datasets provided by the university course, and both files are included in this folder:
+
+- `StartupExpansion.xlsx`: sales and marketing data for 150 stores, with sales region, marketing spend and revenue.
+- `US-Cities-Population.csv`: population estimates for US cities.
+
 ## Skills Demonstrated
 
 - Power BI dashboard development
@@ -59,4 +64,5 @@ Contributed across the project, including data preparation, data modelling, DAX 
 - `03-Sales-Marketing-Task-3.png` – Dashboard screenshot for Task 3
 - `04-Sales-Marketing-Business-Strategy.png` – Business strategy analysis
 - `05-Sales-Marketing-AI-Reflection.png` – AI reflection
-
+- `StartupExpansion.xlsx` – Store sales and marketing data
+- `US-Cities-Population.csv` – US city population data
