@@ -5,6 +5,10 @@
 **Tools:** Microsoft Power BI, DAX  
 **Project type:** Academic project
 
+## Dashboard Preview
+
+![Sales Performance Dashboard](Sales-Performance-Dashboard.png)
+
 ## Overview
 
 Developed a single-page interactive sales performance dashboard to analyse business performance across product categories, subcategories and geographical locations. The dashboard provides an overview of sales, profit and quantity, helping users explore performance and identify areas requiring attention.
