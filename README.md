@@ -1,104 +1,68 @@
-# Rikesh Nagarkoti
+# Sales and Marketing Performance Analysis
 
-### Business Intelligence | Data Analytics | Data Visualisation
+**Tools:** Microsoft Power BI, DAX  
+**Project type:** Group academic project  
+**Team:** Group 16
 
-Welcome to my portfolio!
+## Overview
 
-I am currently pursuing a Master's degree in Business Intelligence at Dalarna University, Sweden. This portfolio showcases my academic projects, data analysis work, dashboards and research.
+Developed a five-page interactive business intelligence dashboard to evaluate sales and marketing performance across different US locations. The project examined revenue, marketing expenditure and Return on Marketing Investment (ROMI) to identify high-performing regions and potential locations for business expansion.
 
-My work covers business intelligence, statistical learning, machine learning, financial analysis and data visualisation.
+## Dashboard Preview
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/rikesh-nagarkoti/) | rikeshnagarkoti77@gmail.com
+**Task 1: Revenue and marketing spend by sales region**
 
----
+![Task 1 - Revenue and marketing spend by region](01-Sales-Marketing-Task-1.png)
 
-## Projects
+**Task 2: Ten potential expansion cities**
 
-| # | Project | Tools | Headline result |
-|---|---------|-------|-----------------|
-| 1 | [Sales Performance Dashboard](./01-Sales-Performance-Dashboard) | Power BI, DAX | Interactive dashboard with KPIs, maps and a discount parameter that predicts profit |
-| 2 | [Sales and Marketing Performance Analysis](./02-Sales-Marketing-Analysis) | Power BI, DAX | Compared ROMI across US regions; Glendale identified as a strong expansion candidate |
-| 3 | [Wine Quality Statistical Learning](./03-Wine-Quality-Statistical-Learning) | Python, scikit-learn | Tuned RBF SVM gave the best classification result (F1 = 0.544) |
-| 4 | [Spotify Song Success Prediction](./04-Spotify-Song-Success-Analysis) | Python, XGBoost | Tuned XGBoost reached ROC-AUC 0.8232 on 87,327 tracks |
-| 5 | [CSR Report Cover Image Analysis](./05-CSR-Report-Cover-Image-Analysis) | Python, K-Means, CLIP | Found 3 cover design strategies across 597 covers from 66 countries |
-| 6 | [Investment Portfolio Risk Analysis](./06-Investment-Portfolio-Risk-Analysis) | R, Monte Carlo | 10,000 simulations: 66.43% estimated probability of profit |
-| 7 | [Hospital Bed Capacity Simulation](./07-Hospital-Bed-Capacity-Simulation) | R, Monte Carlo | Simulation showed 64 beds are needed to meet the occupancy target |
-| 8 | [Data-Driven Leadership Assignments](./08-Data-Driven-Leadership-Assignments) | R, Python | Six assignments on NPV, risk, simulation, data privacy and neuroevolution |
+![Task 2 - Ten potential expansion cities](02-Sales-Marketing-Task-2.png)
 
-Each project folder has its own README with the method, my contribution, findings and the files.
+**Task 3: Interactive dashboard**
 
----
+![Task 3 - Interactive dashboard](03-Sales-Marketing-Task-3.png)
 
-## Project Details
+## My Contribution
 
-### 1. Sales Performance Dashboard
-**Tools:** Power BI, DAX
+Contributed across the project, including data preparation, data modelling, DAX calculations, dashboard development, visualisation, performance analysis and business recommendations.
 
-An interactive dashboard exploring sales, profit and product performance through KPI cards, charts, tables, maps and filters.
+## Key Analysis
 
-### 2. Sales and Marketing Performance Analysis
-**Tools:** Power BI, DAX
+- Compared revenue, marketing expenditure and ROMI across sales regions and states.
+- Identified and evaluated 10 potential expansion cities.
+- Analysed city-level revenue, marketing spend, population estimates and ROMI.
+- Developed interactive dashboard pages with filters, KPIs, maps, charts and tables.
+- Prepared business strategy recommendations based on the analysis.
 
-A group project analysing revenue, marketing expenditure and return on marketing investment (ROMI) across US locations. The dashboard compares regional performance and explores potential expansion opportunities.
+## Key Findings
 
-### 3. Wine Quality Prediction and Exploration
-**Tools:** Python, scikit-learn
+- Region 1 demonstrated stronger overall marketing efficiency, with higher ROMI and lower average marketing expenditure.
+- Glendale showed particularly strong expansion potential, combining high ROMI with a large estimated population.
+- The analysis highlighted opportunities to prioritise smaller and mid-sized cities with promising marketing returns.
 
-A two-part statistical learning assignment analysing red and white wine datasets to investigate factors associated with wine quality.
+## Data
 
-- **Part 1:** Linear, polynomial and logistic regression and K-Nearest Neighbours, evaluated with cross-validation.
-- **Part 2:** Decision trees, random forest, support vector machines, PCA and clustering.
+The project uses two datasets provided by the university course, and both files are included in this folder:
 
-### 4. Spotify Song Success Prediction
-**Tools:** Python, scikit-learn, XGBoost
+- `StartupExpansion.xlsx`: sales and marketing data for 150 stores, with sales region, marketing spend and revenue.
+- `US-Cities-Population.csv`: population estimates for US cities.
 
-A group project analysing 87,327 tracks. It involved data preparation, feature engineering and comparing Logistic Regression, Decision Tree, Random Forest and XGBoost models using F1-score and ROC-AUC.
+## Skills Demonstrated
 
-### 5. CSR Report Cover Image Analysis
-**Tools:** Python, image analysis, K-Means clustering
+- Power BI dashboard development
+- Data modelling and DAX
+- Data visualisation
+- Marketing performance analysis
+- ROMI and KPI analysis
+- Business strategy and decision support
 
-A group research project analysing 597 CSR report covers from 317 financial services organisations across 66 countries. Python-based image analysis and clustering identified three distinct cover design archetypes.
+## Project Materials
 
-### 6. Investment Portfolio Risk Analysis
-**Tools:** R, Monte Carlo simulation
-
-A group project examining investment uncertainty through a simulated portfolio containing Intel and SSAB shares. Used historical returns and 10,000 Monte Carlo simulation paths to explore possible investment outcomes.
-
-### 7. Hospital Bed Capacity Simulation
-**Tools:** R, Monte Carlo simulation, statistical modelling
-
-A group project modelling patient arrivals, length of stay and hospital occupancy. Simulation was used to estimate patient diversion and the bed capacity needed to meet an occupancy target.
-
-### 8. Data-Driven Leadership: Weekly Assignments (Weeks 1-6)
-**Tools:** R, Python, statistical analysis, simulation, financial analysis
-
-Six weekly assignments from the Data-Driven Leadership course at Dalarna University: Net Present Value, the Secretary Problem, Risk Premium, Data Privacy and Surveillance, Neuroevolution, and Emotional Intelligence.
-
----
-
-## Skills
-
-- Business Intelligence
-- Power BI and Data Visualisation
-- Data Analysis and Statistical Analysis
-- Microsoft Excel
-- Python (academic project experience)
-- R (academic project experience)
-- Machine Learning
-- Regression and Classification
-- Monte Carlo Simulation
-- Research and Reporting
-
----
-
-## Education
-
-**Master's Degree in Business Intelligence**
-Dalarna University, Sweden | 2026 - January 2027 (Expected)
-
-**Bachelor's Degree in Business Studies**
-Tribhuvan University, Nepal
-
----
-
-*This portfolio includes individual and group academic projects completed during my studies. Project descriptions reflect the work and methods presented in the respective assignments.*
+- `Sales-and-Marketing-Performance-Analysis.pbix` – Power BI dashboard file
+- `01-Sales-Marketing-Task-1.png` – Dashboard screenshot for Task 1
+- `02-Sales-Marketing-Task-2.png` – Dashboard screenshot for Task 2
+- `03-Sales-Marketing-Task-3.png` – Dashboard screenshot for Task 3
+- `04-Sales-Marketing-Business-Strategy.png` – Business strategy analysis
+- `05-Sales-Marketing-AI-Reflection.png` – AI reflection
+- `StartupExpansion.xlsx` – Store sales and marketing data
+- `US-Cities-Population.csv` – US city population data
